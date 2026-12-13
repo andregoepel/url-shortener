@@ -17,7 +17,7 @@
   </ItemGroup>
 
   <ItemGroup Label="Libraries">
-    <PackageVersion Include="Marten" Version="9.50.3" />
+    <PackageVersion Include="Marten" Version="10.0.1" />
     <PackageVersion Include="Radzen.Blazor" Version="12.1.4" />
     <PackageVersion Include="QRCoder" Version="1.8.1" />
     <!-- Patch the transitive PKCS dependency for GHSA-846f-f764-76mx and GHSA-2fmv-rv2c-59x7. -->
