@@ -20,7 +20,7 @@ var (_, database) = builder.AddStandardPostgres(
 var mailhog = builder.AddStandardMailHog();
 
 builder
-    .AddProject<Projects.AndreGoepel_UrlShortener>("web")
+    .AddDotnetProject("web", "../AndreGoepel.UrlShortener/AndreGoepel.UrlShortener.csproj")
     .WithReference(database)
     .WaitFor(database)
     .WaitFor(mailhog)
