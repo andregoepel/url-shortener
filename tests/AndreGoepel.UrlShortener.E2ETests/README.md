@@ -35,7 +35,7 @@ handlers over a SignalR circuit, reachable only by a real browser.
 
    ```bash
    # from the repo root:
-   pwsh tests/AndreGoepel.UrlShortener.E2ETests/bin/Debug/net10.0/playwright.ps1 install chromium
+   pwsh tests/AndreGoepel.UrlShortener.E2ETests/bin/Debug/net11.0/playwright.ps1 install chromium
    ```
 
 ### Using Podman instead of Docker

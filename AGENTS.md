@@ -300,7 +300,7 @@ Orchestrated via .NET Aspire. See `README.md` for the route/feature overview.
   needing a live Blazor circuit (see Testing below)
 
 ## Tech Stack
-- .NET 10, Blazor (static SSR public page + InteractiveServer admin), .NET Aspire
+- .NET 11, Blazor (static SSR public page + InteractiveServer admin), .NET Aspire
 - Marten + PostgreSQL (documents), Wolverine (durable messaging — async click recording)
 - Radzen (admin UI components), QRCoder (QR PNGs)
 - xUnit v3
