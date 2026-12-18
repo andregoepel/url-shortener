@@ -13,17 +13,12 @@ public sealed class CreateRateLimiter(IOptions<CreateRateLimiterOptions> options
     private readonly PartitionedRateLimiter<string> _limiter = PartitionedRateLimiter.Create<
         string,
         string
-    >(key =>
-        RateLimitPartition.GetFixedWindowLimiter(
-            key,
-            _ => new FixedWindowRateLimiterOptions
-            {
-                PermitLimit = options.Value.PermitLimit,
-                Window = options.Value.Window,
-                QueueLimit = 0,
-            }
-        )
-    );
+    >(key => RateLimitPartition.GetFixedWindowLimiter(key, _ => new FixedWindowRateLimiterOptions
+        {
+            PermitLimit = options.Value.PermitLimit,
+            Window = options.Value.Window,
+            QueueLimit = 0,
+        }));
 
     public bool TryAcquire(string partitionKey)
     {
