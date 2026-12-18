@@ -8,7 +8,7 @@ on:
 
 jobs:
   ci:
-    uses: andregoepel/workflows/.github/workflows/ci-hostapp.yml@main
+    uses: andregoepel/workflows/.github/workflows/ci-hostapp.yml@f963972e849806da5fb3ccbec1c82f36e98d0fb2 # main
     with:
       global-json-file: global.json
       restore-projects: |
