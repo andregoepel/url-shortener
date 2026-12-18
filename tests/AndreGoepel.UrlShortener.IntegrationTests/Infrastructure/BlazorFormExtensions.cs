@@ -36,8 +36,7 @@ internal static class BlazorFormExtensions
         IDictionary<string, string?> overrides
     )
     {
-        var form =
-            doc.QuerySelector(formSelector)
+        var form = doc.QuerySelector(formSelector)
             ?? throw new InvalidOperationException($"No element matched '{formSelector}'.");
 
         var fields = new Dictionary<string, string>();
