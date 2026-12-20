@@ -4,7 +4,7 @@
   </PropertyGroup>
 
   <ItemGroup Label="AndreGoepel">
-    <PackageVersion Include="AndreGoepel.Design.Blazor" Version="2.0.0" />
+    <PackageVersion Include="AndreGoepel.Design.Blazor" Version="2.0.1" />
     <PackageVersion Include="AndreGoepel.AppFoundation" Version="3.0.0" />
     <PackageVersion Include="AndreGoepel.AppFoundation.Hosting" Version="3.0.0" />
     <PackageVersion Include="AndreGoepel.Marten.Identity.Blazor" Version="3.0.1" />
