@@ -51,13 +51,13 @@
       },
       "AndreGoepel.Marten.Identity.Blazor": {
         "type": "Direct",
-        "requested": "[3.0.1, )",
-        "resolved": "3.0.1",
-        "contentHash": "dtiVFSqpeJCM2DkRgpRAiMgc8y1eBOXFi/FtOjjwh/YDz3FueIxSGZOIXQNcBkMNLJ7BKuMhBTdstWSNPp2Odw==",
+        "requested": "[3.0.3, )",
+        "resolved": "3.0.3",
+        "contentHash": "aborH/g4c0KQ9KbV84SqrASoN7eRbhAOCFtF252wHHj+Ysj/+3YEp9x1oaoXwTFf3aEY2EGZ91LoBGsZM1gZqw==",
         "dependencies": {
           "AndreGoepel.Design.Blazor": "2.0.0",
           "AndreGoepel.Marten.Configuration": "2.0.0",
-          "AndreGoepel.Marten.Identity": "3.0.1",
+          "AndreGoepel.Marten.Identity": "3.0.3",
           "Marten": "10.3.0",
           "Radzen.Blazor": "13.8.0"
         }
@@ -89,11 +89,11 @@
       },
       "QRCoder": {
         "type": "Direct",
-        "requested": "[1.9.0, )",
-        "resolved": "1.9.0",
-        "contentHash": "5hLj/PNkFnIcSk9VOJzhBgspByhSkBtF0tAJpWyLOXqZ0c2WE2H8YTWEEOArLkjwXZh5LHfpoqjDwomrJq0mGA==",
+        "requested": "[1.10.0, )",
+        "resolved": "1.10.0",
+        "contentHash": "y8TWCkL9pa0vQs/kPxqc/SRhhjIUicgI4qtqKiYF4lQgw8+BDyysTZtTddGrrYT4A4gF9W3wk5QBXvPgwgFiKQ==",
         "dependencies": {
-          "System.Drawing.Common": "6.0.0"
+          "System.Drawing.Common": "8.0.34"
         }
       },
       "Radzen.Blazor": {
@@ -152,12 +152,12 @@
       },
       "AndreGoepel.Marten.Identity": {
         "type": "Transitive",
-        "resolved": "3.0.1",
-        "contentHash": "E/6eXZCRzu49Ogk9aSYcAhj7Civ54cngufjJ0jK8rMGGRPPKij8sCvWHcJdIt3zcvMgYNdbQ1vEcu7cmL2k6eA==",
+        "resolved": "3.0.3",
+        "contentHash": "92vzXXsp4tGNa8wDUte/z/cFcNrzVr4PDgolMiZ5dBrakP/oZq0CPEygxSUjubLKOJzG4V2wiUe8yNtVIKZKqw==",
         "dependencies": {
           "AndreGoepel.Core": "2.0.0",
           "AndreGoepel.Marten.Configuration": "2.0.0",
-          "AndreGoepel.Marten.Identity.Abstractions": "3.0.1",
+          "AndreGoepel.Marten.Identity.Abstractions": "3.0.3",
           "Marten": "10.3.0",
           "Marten.AspNetCore": "10.3.0",
           "Quartz.Extensions.Hosting": "4.10.0"
@@ -165,8 +165,8 @@
       },
       "AndreGoepel.Marten.Identity.Abstractions": {
         "type": "Transitive",
-        "resolved": "3.0.1",
-        "contentHash": "Jy/0tpvZbNZ9/FlVvtjyfB/4FsPe0z/zjfckAxOGGljC1sWne2LYBnKWFrSVVhaqA+EXQ8KXchQk12SUTR2tQQ=="
+        "resolved": "3.0.3",
+        "contentHash": "MoGOwhXx0Tr0m6t9cQPuqyM0CxfpfGU09B2h0HzR7QE8Na0d3TeaQjpNzpGb8r7+r7w5qbDX8Zd1gGzxYMTWkQ=="
       },
       "Cronos": {
         "type": "Transitive",
@@ -474,8 +474,8 @@
       },
       "Microsoft.Win32.SystemEvents": {
         "type": "Transitive",
-        "resolved": "6.0.0",
-        "contentHash": "hqTM5628jSsQiv+HGpiq3WKBl2c8v1KZfby2J6Pr7pEPlK9waPdgEO6b8A/+/xn/yZ9ulv8HuqK71ONy2tg67A=="
+        "resolved": "8.0.0",
+        "contentHash": "9opKRyOKMCi2xJ7Bj7kxtZ1r9vbzosMvRrdEhVhDz8j8MoBGgB+WmC94yH839NPH+BclAjtQ/pyagvi/8gDLkw=="
       },
       "MimeKit.Core": {
         "type": "Transitive",
@@ -681,10 +681,10 @@
       },
       "System.Drawing.Common": {
         "type": "Transitive",
-        "resolved": "6.0.0",
-        "contentHash": "NfuoKUiP2nUWwKZN6twGqXioIe1zVD0RIj2t976A+czLHr2nY454RwwXs6JU9Htc6mwqL6Dn/nEL3dpVf2jOhg==",
+        "resolved": "8.0.34",
+        "contentHash": "yOas90AdhOD3EtD2UbWMyyJWM+eUa7E+NTnUSpAxFU2lS/bHesq/QR5cr5ERQqVfffgCIGL/0PkxLltfmUlL5w==",
         "dependencies": {
-          "Microsoft.Win32.SystemEvents": "6.0.0"
+          "Microsoft.Win32.SystemEvents": "8.0.0"
         }
       },
       "System.Numerics.Tensors": {
