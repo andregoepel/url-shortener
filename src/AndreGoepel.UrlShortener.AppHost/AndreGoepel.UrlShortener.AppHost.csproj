@@ -22,6 +22,8 @@
     <PackageReference Include="Aspire.Hosting.Dotnet" Version="17.0.2" />
     <PackageReference Include="Aspire.Hosting.PostgreSQL" Version="17.0.2" />
     <PackageReference Include="AndreGoepel.AppFoundation.Aspire" Version="3.0.0" />
+    <!-- GHSA-r5w3-c3gf-w53h: patch the transitive YamlDotNet dependency of Aspire. -->
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
   <ItemGroup>
