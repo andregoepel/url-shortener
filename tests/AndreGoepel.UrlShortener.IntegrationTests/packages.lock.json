@@ -1305,7 +1305,7 @@
           "AndreGoepel.AppFoundation.Hosting": "[3.0.1, )",
           "AndreGoepel.Design.Blazor": "[2.0.3, )",
           "AndreGoepel.Marten.Identity.Blazor": "[3.0.3, )",
-          "Marten": "[10.4.0, )",
+          "Marten": "[10.7.0, )",
           "Microsoft.VisualStudio.Azure.Containers.Tools.Targets": "[1.23.0, )",
           "QRCoder": "[1.10.0, )",
           "Radzen.Blazor": "[13.8.2, )"
@@ -1373,7 +1373,7 @@
       },
       "Marten": {
         "type": "CentralTransitive",
-        "requested": "[10.4.0, )",
+        "requested": "[10.7.0, )",
         "resolved": "10.7.0",
         "contentHash": "NaCruJwgvmYMqiGRztY6hfRqm73juP3xPDzs2kmDGim/Lk22TjrHVRbkmHesTeFAaQHSYMsBQsBe6pYAdOR6gg==",
         "dependencies": {
